@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fizel Designer</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* Reset básico e configurações de página */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Rajdhani', sans-serif;
+        }
+
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Container do Fundo Animado */
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            /* Fica no fundo */
+        }
+
+        /* Container principal dos links */
+        .container {
+            width: 100%;
+            max-width: 500px;
+            padding: 40px 20px;
+            z-index: 2;
+            /* Fica por cima do fundo */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Estilo da Logo ou Foto de Perfil */
+        .logo {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .logo img {
+            max-width: 250px;
+            /* Ajuste o tamanho da sua logo aqui */
+        }
+
+        /* Fallback de texto caso não tenha imagem da logo */
+        .logo h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* ESTILOS DOS BOTÕES (LINKS) - LIQUID GLASS */
+        .link-btn {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 25px;
+            margin-bottom: 15px;
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 1.1rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+
+            /* Efeito de Vidro (Glassmorphism) */
+            background: rgba(25, 25, 25, 0.4);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+
+            border-radius: 16px;
+            /* Bordas arredondadas */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+
+            transition: all 0.4s ease;
+        }
+
+        /* Efeito Hover (Mouse em cima) para botões secundários */
+        .link-btn:hover {
+            background: rgba(25, 25, 25, 0.6);
+            border: 1px solid #ff0055;
+            box-shadow: 0 0 20px rgba(255, 0, 85, 0.6), inset 0 0 10px rgba(255, 0, 85, 0.2);
+            color: #fff;
+            transform: translateY(-3px);
+        }
+
+        /* Estilo específico do botão Destaque (Principal) */
+        .btn-destaque {
+            background: rgba(229, 0, 70, 0.15);
+            border: 1px solid rgba(229, 0, 70, 0.5);
+            margin-bottom: 25px;
+            /* Mais espaço abaixo do principal */
+        }
+
+        .btn-destaque:hover {
+            background: rgba(229, 0, 70, 0.3);
+            border: 1px solid #ff1a66;
+            box-shadow: 0 0 25px rgba(255, 26, 102, 0.8), inset 0 0 15px rgba(255, 26, 102, 0.4);
+            transform: scale(1.02);
+            /* Cresce um pouquinho no hover */
+        }
+
+        /* Ícones dentro do botão */
+        .link-btn i {
+            font-size: 1.2rem;
+        }
+
+        .link-btn .fa-chevron-right {
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        /* Copyright no rodapé */
+        .footer {
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #555;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="particles-js"></div>
+
+    <div class="container">
+        <div class="logo">
+            <h1><span style="color:#e50046">FIZEL</span>DESIGNER</h1>
+        </div>
+
+        <a href="https://wa.me/5532999690215" class="link-btn btn-destaque" target="_blank">
+            <i class="fa-solid fa-headset"></i>
+            <span>FAÇA UM ORÇAMENTO</span>
+            <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="https://behance.net/fizel" class="link-btn" target="_blank">
+            <i class="fa-brands fa-behance"></i>
+            <span>PORTFÓLIO BEHANCE</span>
+            <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="https://youtube.com/fizelvideos" class="link-btn" target="_blank">
+            <i class="fa-brands fa-youtube"></i>
+            <span>CANAL NO YOUTUBE</span>
+            <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@fizel.rar" class="link-btn" target="_blank">
+            <i class="fa-brands fa-tiktok"></i>
+            <span>MEU TIKTOK</span>
+            <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="https://instagram.com/fizel.rar" class="link-btn" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+            <span>MEU INSTAGRAM</span>
+            <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <div class="footer">
+            FIZEL DESIGNER 2026
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        // Configuração do fundo animado (Estrelas lentas)
+        particlesJS('particles-js', {
+            "particles": {
+                "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+                "color": { "value": "#ffffff" },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.5, "random": true },
+                "size": { "value": 3, "random": true },
+                "line_linked": { "enable": false }, /* Remove as linhas entre os pontos */
+                "move": {
+                    "enable": true,
+                    "speed": 0.5, /* Velocidade bem lenta*/
+                    "direction": "top", /* Sobe levemente */
+                    "random": true,
+                    "out_mode": "out"
+                }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": {
+                    "onhover": { "enable": false },
+                    "onclick": { "enable": false }
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
+
+</body>
+
+</html>
